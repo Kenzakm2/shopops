@@ -36,6 +36,22 @@ resource "aws_security_group" "jenkins" {
     cidr_blocks = ["18.206.107.24/29"]
   }
 
+  ingress {
+    description = "Webhook GitHub"
+    from_port   = 8080
+    to_port     = 8080
+    protocol    = "tcp"
+    cidr_blocks = [
+      "192.30.252.0/22",
+      "185.199.108.0/22",
+      "140.82.112.0/20",
+      "143.55.64.0/20",
+      "9.234.106.48/28",
+      "9.234.98.160/28",
+      "9.234.98.176/28",
+    ]
+  }
+
   egress {
     from_port   = 0
     to_port     = 0

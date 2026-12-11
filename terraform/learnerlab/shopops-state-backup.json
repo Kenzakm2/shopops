@@ -1,0 +1,1531 @@
+{
+  "version": 4,
+  "terraform_version": "1.17.2",
+  "serial": 4,
+  "lineage": "b5e13428-9285-e535-b09c-a6680f45d722",
+  "outputs": {
+    "ecr_urls": {
+      "value": {
+        "cart": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-cart",
+        "catalog": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-catalog",
+        "checkout": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-checkout",
+        "orders": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-orders",
+        "ui": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-ui"
+      },
+      "type": [
+        "object",
+        {
+          "cart": "string",
+          "catalog": "string",
+          "checkout": "string",
+          "orders": "string",
+          "ui": "string"
+        }
+      ]
+    },
+    "subnet_ids": {
+      "value": [
+        "subnet-04c57a68f8be9169f",
+        "subnet-03bf64a6b33f50a86"
+      ],
+      "type": [
+        "tuple",
+        [
+          "string",
+          "string"
+        ]
+      ]
+    },
+    "vpc_id": {
+      "value": "vpc-0c659aecf9766a259",
+      "type": "string"
+    }
+  },
+  "resources": [
+    {
+      "mode": "data",
+      "type": "archive_file",
+      "name": "incident",
+      "provider": "provider[\"registry.terraform.io/hashicorp/archive\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "exclude_symlink_directories": null,
+            "excludes": null,
+            "id": "018461cadc9c3b6c0ec1e1868c5856c39d5b5aa6",
+            "output_base64sha256": "2/8ICVJSX1S/MSisKHBzAeEJoSK4L8Jin3ygOtSyLX0=",
+            "output_base64sha512": "Cr/Y8fEnrpLKdQq5NhaQLluPYFIwPM61mmvR1A0nNQc+Rojx5sC6cF+nkF6bYit9K0rk5LHqwovY3oV2nZ3v9A==",
+            "output_file_mode": null,
+            "output_md5": "3184948e5ce41b7c9b8b6848f560c1ee",
+            "output_path": "./incident.zip",
+            "output_sha": "018461cadc9c3b6c0ec1e1868c5856c39d5b5aa6",
+            "output_sha256": "dbff080952525f54bf3128ac28707301e109a122b82fc2629f7ca03ad4b22d7d",
+            "output_sha512": "0abfd8f1f127ae92ca750ab93616902e5b8f6052303cceb59a6bd1d40d2735073e4688f1e6c0ba705fa7905e9b622b7d2b4ae4e4b1eac28bd8de85769d9deff4",
+            "output_size": 141,
+            "source": [],
+            "source_content": null,
+            "source_content_filename": null,
+            "source_dir": null,
+            "source_file": "./incident.py",
+            "type": "zip"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "aws_availability_zones",
+      "name": "available",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "all_availability_zones": null,
+            "exclude_names": null,
+            "exclude_zone_ids": null,
+            "filter": null,
+            "group_names": [
+              "us-east-1-zg-1"
+            ],
+            "id": "us-east-1",
+            "names": [
+              "us-east-1a",
+              "us-east-1b",
+              "us-east-1c",
+              "us-east-1d",
+              "us-east-1e",
+              "us-east-1f"
+            ],
+            "state": "available",
+            "timeouts": null,
+            "zone_ids": [
+              "use1-az6",
+              "use1-az1",
+              "use1-az2",
+              "use1-az4",
+              "use1-az3",
+              "use1-az5"
+            ]
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "aws_caller_identity",
+      "name": "current",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "account_id": "611558114691",
+            "arn": "arn:aws:sts::611558114691:assumed-role/voclabs/user5570110=kenza.karamostefa@univ-constantine2.dz",
+            "id": "611558114691",
+            "user_id": "AROAY4Y5UIWB5LN6L7BK6:user5570110=kenza.karamostefa@univ-constantine2.dz"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "aws_iam_instance_profile",
+      "name": "lab",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:iam::611558114691:instance-profile/LabInstanceProfile",
+            "create_date": "2026-12-09 17:23:51 +0000 UTC",
+            "id": "AIPAY4Y5UIWBQUDG3XJ26",
+            "name": "LabInstanceProfile",
+            "path": "/",
+            "role_arn": "arn:aws:iam::611558114691:role/LabRole",
+            "role_id": "AROAY4Y5UIWBX6LFJ5F7J",
+            "role_name": "LabRole"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "aws_iam_role",
+      "name": "lab_role",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:iam::611558114691:role/LabRole",
+            "assume_role_policy": "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"Service\":[\"iot.amazonaws.com\",\"iotevents.amazonaws.com\",\"elasticloadbalancing.amazonaws.com\",\"elasticfilesystem.amazonaws.com\",\"rekognition.amazonaws.com\",\"credentials.iot.amazonaws.com\",\"application-autoscaling.amazonaws.com\",\"databrew.amazonaws.com\",\"ecs-tasks.amazonaws.com\",\"iotanalytics.amazonaws.com\",\"sns.amazonaws.com\",\"servicecatalog.amazonaws.com\",\"rds.amazonaws.com\",\"sqs.amazonaws.com\",\"codewhisperer.amazonaws.com\",\"pipes.amazonaws.com\",\"eks.amazonaws.com\",\"codedeploy.amazonaws.com\",\"backup.amazonaws.com\",\"ec2.amazonaws.com\",\"forecast.amazonaws.com\",\"athena.amazonaws.com\",\"lambda.amazonaws.com\",\"resource-groups.amazonaws.com\",\"elasticmapreduce.amazonaws.com\",\"ec2.application-autoscaling.amazonaws.com\",\"autoscaling.amazonaws.com\",\"scheduler.amazonaws.com\",\"sagemaker.amazonaws.com\",\"batch.amazonaws.com\",\"cloudformation.amazonaws.com\",\"states.amazonaws.com\",\"kms.amazonaws.com\",\"apigateway.amazonaws.com\",\"eks-fargate-pods.amazonaws.com\",\"ssm.amazonaws.com\",\"elasticbeanstalk.amazonaws.com\",\"ecs.amazonaws.com\",\"kinesis.amazonaws.com\",\"s3.amazonaws.com\",\"redshift.amazonaws.com\",\"secretsmanager.amazonaws.com\",\"kinesisanalytics.amazonaws.com\",\"events.amazonaws.com\",\"firehose.amazonaws.com\",\"logs.amazonaws.com\",\"dynamodb.amazonaws.com\",\"cognito-idp.amazonaws.com\",\"glue.amazonaws.com\",\"deepracer.amazonaws.com\",\"codecommit.amazonaws.com\",\"cloudtrail.amazonaws.com\"],\"AWS\":\"arn:aws:iam::611558114691:role/LabRole\"},\"Action\":\"sts:AssumeRole\"}]}",
+            "create_date": "2026-12-09T17:23:32Z",
+            "description": "",
+            "id": "LabRole",
+            "max_session_duration": 3600,
+            "name": "LabRole",
+            "path": "/",
+            "permissions_boundary": "",
+            "role_last_used": [
+              {
+                "last_used_date": "",
+                "region": ""
+              }
+            ],
+            "tags": {
+              "cloudlab": "c241460a6054000l19033513t1w611558114691"
+            },
+            "unique_id": "AROAY4Y5UIWBX6LFJ5F7J"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "aws_ssm_parameter",
+      "name": "al2023",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ssm:us-east-1::parameter/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64",
+            "id": "/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64",
+            "insecure_value": "ami-03131b864b200af53",
+            "name": "/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64",
+            "type": "String",
+            "value": "ami-03131b864b200af53",
+            "version": 208,
+            "with_decryption": true
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "value"
+              }
+            ]
+          ],
+          "identity_schema_version": 0
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_cloudwatch_metric_alarm",
+      "name": "cpu_high",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "actions_enabled": true,
+            "alarm_actions": [
+              "arn:aws:sns:us-east-1:611558114691:shopops-alerts"
+            ],
+            "alarm_description": "",
+            "alarm_name": "shopops-eks-cpu-high",
+            "arn": "arn:aws:cloudwatch:us-east-1:611558114691:alarm:shopops-eks-cpu-high",
+            "comparison_operator": "GreaterThanThreshold",
+            "datapoints_to_alarm": 0,
+            "dimensions": {
+              "AutoScalingGroupName": "eks-shopops-workers-8ed12e1a-e19f-e4b7-8acb-1e6a422b3ab8"
+            },
+            "evaluate_low_sample_count_percentiles": "",
+            "evaluation_periods": 1,
+            "extended_statistic": "",
+            "id": "shopops-eks-cpu-high",
+            "insufficient_data_actions": null,
+            "metric_name": "CPUUtilization",
+            "metric_query": [],
+            "namespace": "AWS/EC2",
+            "ok_actions": null,
+            "period": 300,
+            "statistic": "Average",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "threshold": 75,
+            "threshold_metric_id": "",
+            "treat_missing_data": "notBreaching",
+            "unit": ""
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ==",
+          "dependencies": [
+            "aws_eks_cluster.shopops",
+            "aws_eks_node_group.workers",
+            "aws_launch_template.workers",
+            "aws_sns_topic.alerts",
+            "aws_subnet.public",
+            "aws_vpc.main",
+            "data.aws_availability_zones.available",
+            "data.aws_iam_role.lab_role"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_dynamodb_table",
+      "name": "carts",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:dynamodb:us-east-1:611558114691:table/shopops-carts",
+            "attribute": [
+              {
+                "name": "customerId",
+                "type": "S"
+              },
+              {
+                "name": "id",
+                "type": "S"
+              }
+            ],
+            "billing_mode": "PAY_PER_REQUEST",
+            "deletion_protection_enabled": false,
+            "global_secondary_index": [
+              {
+                "hash_key": "customerId",
+                "name": "idx_global_customerId",
+                "non_key_attributes": [],
+                "on_demand_throughput": [],
+                "projection_type": "ALL",
+                "range_key": "",
+                "read_capacity": 0,
+                "write_capacity": 0
+              }
+            ],
+            "hash_key": "id",
+            "id": "shopops-carts",
+            "import_table": [],
+            "local_secondary_index": [],
+            "name": "shopops-carts",
+            "on_demand_throughput": [],
+            "point_in_time_recovery": [
+              {
+                "enabled": false,
+                "recovery_period_in_days": 0
+              }
+            ],
+            "range_key": null,
+            "read_capacity": 0,
+            "replica": [],
+            "restore_date_time": null,
+            "restore_source_name": null,
+            "restore_source_table_arn": null,
+            "restore_to_latest_time": null,
+            "server_side_encryption": [],
+            "stream_arn": "",
+            "stream_enabled": false,
+            "stream_label": "",
+            "stream_view_type": "",
+            "table_class": "STANDARD",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null,
+            "ttl": [
+              {
+                "attribute_name": "",
+                "enabled": false
+              }
+            ],
+            "write_capacity": 0
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjYwMDAwMDAwMDAwMCwidXBkYXRlIjozNjAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIxIn0="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_dynamodb_table",
+      "name": "incidents",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:dynamodb:us-east-1:611558114691:table/shopops-incidents",
+            "attribute": [
+              {
+                "name": "id",
+                "type": "S"
+              }
+            ],
+            "billing_mode": "PAY_PER_REQUEST",
+            "deletion_protection_enabled": false,
+            "global_secondary_index": [],
+            "hash_key": "id",
+            "id": "shopops-incidents",
+            "import_table": [],
+            "local_secondary_index": [],
+            "name": "shopops-incidents",
+            "on_demand_throughput": [],
+            "point_in_time_recovery": [
+              {
+                "enabled": false,
+                "recovery_period_in_days": 0
+              }
+            ],
+            "range_key": null,
+            "read_capacity": 0,
+            "replica": [],
+            "restore_date_time": null,
+            "restore_source_name": null,
+            "restore_source_table_arn": null,
+            "restore_to_latest_time": null,
+            "server_side_encryption": [],
+            "stream_arn": "",
+            "stream_enabled": false,
+            "stream_label": "",
+            "stream_view_type": "",
+            "table_class": "STANDARD",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null,
+            "ttl": [
+              {
+                "attribute_name": "",
+                "enabled": false
+              }
+            ],
+            "write_capacity": 0
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjYwMDAwMDAwMDAwMCwidXBkYXRlIjozNjAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIxIn0="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_ecr_repository",
+      "name": "svc",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "index_key": "cart",
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ecr:us-east-1:611558114691:repository/retail-cart",
+            "encryption_configuration": [
+              {
+                "encryption_type": "AES256",
+                "kms_key": ""
+              }
+            ],
+            "force_delete": true,
+            "id": "retail-cart",
+            "image_scanning_configuration": [
+              {
+                "scan_on_push": false
+              }
+            ],
+            "image_tag_mutability": "MUTABLE",
+            "name": "retail-cart",
+            "registry_id": "611558114691",
+            "repository_url": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-cart",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiZGVsZXRlIjoxMjAwMDAwMDAwMDAwfX0="
+        },
+        {
+          "index_key": "catalog",
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ecr:us-east-1:611558114691:repository/retail-catalog",
+            "encryption_configuration": [
+              {
+                "encryption_type": "AES256",
+                "kms_key": ""
+              }
+            ],
+            "force_delete": true,
+            "id": "retail-catalog",
+            "image_scanning_configuration": [
+              {
+                "scan_on_push": false
+              }
+            ],
+            "image_tag_mutability": "MUTABLE",
+            "name": "retail-catalog",
+            "registry_id": "611558114691",
+            "repository_url": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-catalog",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiZGVsZXRlIjoxMjAwMDAwMDAwMDAwfX0="
+        },
+        {
+          "index_key": "checkout",
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ecr:us-east-1:611558114691:repository/retail-checkout",
+            "encryption_configuration": [
+              {
+                "encryption_type": "AES256",
+                "kms_key": ""
+              }
+            ],
+            "force_delete": true,
+            "id": "retail-checkout",
+            "image_scanning_configuration": [
+              {
+                "scan_on_push": false
+              }
+            ],
+            "image_tag_mutability": "MUTABLE",
+            "name": "retail-checkout",
+            "registry_id": "611558114691",
+            "repository_url": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-checkout",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiZGVsZXRlIjoxMjAwMDAwMDAwMDAwfX0="
+        },
+        {
+          "index_key": "orders",
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ecr:us-east-1:611558114691:repository/retail-orders",
+            "encryption_configuration": [
+              {
+                "encryption_type": "AES256",
+                "kms_key": ""
+              }
+            ],
+            "force_delete": true,
+            "id": "retail-orders",
+            "image_scanning_configuration": [
+              {
+                "scan_on_push": false
+              }
+            ],
+            "image_tag_mutability": "MUTABLE",
+            "name": "retail-orders",
+            "registry_id": "611558114691",
+            "repository_url": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-orders",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiZGVsZXRlIjoxMjAwMDAwMDAwMDAwfX0="
+        },
+        {
+          "index_key": "ui",
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ecr:us-east-1:611558114691:repository/retail-ui",
+            "encryption_configuration": [
+              {
+                "encryption_type": "AES256",
+                "kms_key": ""
+              }
+            ],
+            "force_delete": true,
+            "id": "retail-ui",
+            "image_scanning_configuration": [
+              {
+                "scan_on_push": false
+              }
+            ],
+            "image_tag_mutability": "MUTABLE",
+            "name": "retail-ui",
+            "registry_id": "611558114691",
+            "repository_url": "611558114691.dkr.ecr.us-east-1.amazonaws.com/retail-ui",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiZGVsZXRlIjoxMjAwMDAwMDAwMDAwfX0="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_eks_addon",
+      "name": "ebs_csi",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "addon_name": "aws-ebs-csi-driver",
+            "addon_version": "v1.69.0-eksbuild.1",
+            "arn": "arn:aws:eks:us-east-1:611558114691:addon/eks-shopops/aws-ebs-csi-driver/6ad12e1b-d71b-1f59-c05a-5a7ecb3e8114",
+            "cluster_name": "eks-shopops",
+            "configuration_values": "",
+            "created_at": "2026-12-09T19:11:22Z",
+            "id": "eks-shopops:aws-ebs-csi-driver",
+            "modified_at": "2026-12-09T19:11:55Z",
+            "pod_identity_association": [],
+            "preserve": null,
+            "resolve_conflicts": null,
+            "resolve_conflicts_on_create": null,
+            "resolve_conflicts_on_update": null,
+            "service_account_role_arn": "",
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjI0MDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "aws_eks_cluster.shopops",
+            "aws_eks_node_group.workers",
+            "aws_launch_template.workers",
+            "aws_subnet.public",
+            "aws_vpc.main",
+            "data.aws_availability_zones.available",
+            "data.aws_iam_role.lab_role"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_eks_cluster",
+      "name": "shopops",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "access_config": [
+              {
+                "authentication_mode": "API_AND_CONFIG_MAP",
+                "bootstrap_cluster_creator_admin_permissions": true
+              }
+            ],
+            "arn": "arn:aws:eks:us-east-1:611558114691:cluster/eks-shopops",
+            "bootstrap_self_managed_addons": true,
+            "certificate_authority": [
+              {
+                "data": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURNVENDQWhtZ0F3SUJBZ0lRYTRJODRPZDBGQTlTRUVNTkxwbEZ5ekFOQmdrcWhraUc5dzBCQVFzRkFEQW4KTVJBd0RnWURWUVFLRXdkQlYxTWdSVXRUTVJNd0VRWURWUVFERXdwcmRXSmxjbTVsZEdWek1CNFhEVEkyTVRJdwpPVEU1TURJd00xb1hEVE14TVRJd09ERTVNREl3TTFvd0p6RVFNQTRHQTFVRUNoTUhRVmRUSUVWTFV6RVRNQkVHCkExVUVBeE1LYTNWaVpYSnVaWFJsY3pDQ0FTSXdEUVlKS29aSWh2Y05BUUVCQlFBRGdnRVBBRENDQVFvQ2dnRUIKQUx0TFpTaDdmZ01SUXRXdWdHOENJdTBBU3VtbndJQUt4Sm5zdkcxR0xXMzlPaG1uVGJHMVg3aGl1Q2JudkNtagpSRFVDelFqKzliMFBlTXgxdFJVckcxdWN5RzhGSVdqckVTQ2FYYXB5cm9qY1dvdDVKNzBmTHJtUmVTQ2c5S2h6CnV3bU5TWi9pblJjbEZmQ2xNTVd1ZXBXT2t5TXFzVHE1RTR4M2ZZajF3dmdWU1djQ1BTdTVuZ1BhdUhjYjVBUVQKaTlQMjgrUlllbEZCY1JCMTFZdS84eTNrV3hLRnRheUtoZElEWlpqdWxYNGJuN0tqQm1CZEIrRCtGeDU2SFdDUgoyeThmNDN1V3dNdWQ3cktWYk9GKzRUUVlsUVVLZ2ZVbkdmN2lzTzNSOVZGNDVOSng2K1hvYVlCSUlxNUp3TWM5CktOU2grQ0pFdDcxSGU4NGU1Z2ZUZHFrQ0F3RUFBYU5aTUZjd0RnWURWUjBQQVFIL0JBUURBZ0trTUE4R0ExVWQKRXdFQi93UUZNQU1CQWY4d0hRWURWUjBPQkJZRUZMUVQ2VUhKZ0JxcEtENW80Qk1KNS9vK3BaMFdNQlVHQTFVZApFUVFPTUF5Q0NtdDFZbVZ5Ym1WMFpYTXdEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBSUEreUlqUWt4bURzYmlMCnJBUnd4bVN6MVlmMGRxaCs1cy9RQ2VBeTdIdlYzQTJlaXpWenFYYkY2OWlrN0M3L0RMWEtnVkQ1MXVoaTNSNFcKN1JsNG5NaWRqbnRDY2ZFTGFQb1VBcCtNUnE1MHdlR1NjSi9kWE5ZUDlaLytUMTJldytTM2NrTnlGaFZGRXF2RwpEZlVPNVU4VjYwT2IxYmdiUkNZb0FxbFZUVTZNb2tsQlBUYlhwdWpwZmxQazdxZEFKL2t3OUx3RURpUWNBb01sClNUM3BPeDhOTjE1U3A5akdiNWtpWlZSMVZmcVQxTE5QTXl4UnFJU0RzQk1LNVdaa3lkVXdMem5GdnlRRlpEUFMKRU8rd2NhdHF0YTFXWkwzdHpVMkM4a29odnFMVVM3OGxxYTFYYzVRNWlDc3lUMFNnRTZMYnFkNXJ1bUVtaVFTNApETWVjTjZRPQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg=="
+              }
+            ],
+            "cluster_id": null,
+            "compute_config": [],
+            "created_at": "2026-12-09T19:01:40Z",
+            "enabled_cluster_log_types": null,
+            "encryption_config": [],
+            "endpoint": "https://6FFD2E4F3E5C791CDE5D15A99B898754.gr7.us-east-1.eks.amazonaws.com",
+            "force_update_version": null,
+            "id": "eks-shopops",
+            "identity": [
+              {
+                "oidc": [
+                  {
+                    "issuer": "https://oidc.eks.us-east-1.amazonaws.com/id/6FFD2E4F3E5C791CDE5D15A99B898754"
+                  }
+                ]
+              }
+            ],
+            "kubernetes_network_config": [
+              {
+                "elastic_load_balancing": [
+                  {
+                    "enabled": false
+                  }
+                ],
+                "ip_family": "ipv4",
+                "service_ipv4_cidr": "172.20.0.0/16",
+                "service_ipv6_cidr": ""
+              }
+            ],
+            "name": "eks-shopops",
+            "outpost_config": [],
+            "platform_version": "eks.53",
+            "remote_network_config": [],
+            "role_arn": "arn:aws:iam::611558114691:role/LabRole",
+            "status": "ACTIVE",
+            "storage_config": [],
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null,
+            "upgrade_policy": [
+              {
+                "support_type": "EXTENDED"
+              }
+            ],
+            "version": "1.33",
+            "vpc_config": [
+              {
+                "cluster_security_group_id": "sg-01284d8684ed2c71a",
+                "endpoint_private_access": false,
+                "endpoint_public_access": true,
+                "public_access_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "security_group_ids": null,
+                "subnet_ids": [
+                  "subnet-03bf64a6b33f50a86",
+                  "subnet-04c57a68f8be9169f"
+                ],
+                "vpc_id": "vpc-0c659aecf9766a259"
+              }
+            ],
+            "zonal_shift_config": []
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjkwMDAwMDAwMDAwMCwidXBkYXRlIjozNjAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIxIn0=",
+          "dependencies": [
+            "aws_subnet.public",
+            "aws_vpc.main",
+            "data.aws_availability_zones.available",
+            "data.aws_iam_role.lab_role"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_eks_node_group",
+      "name": "workers",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "ami_type": "AL2023_x86_64_STANDARD",
+            "arn": "arn:aws:eks:us-east-1:611558114691:nodegroup/eks-shopops/shopops-workers/8ed12e1a-e19f-e4b7-8acb-1e6a422b3ab8",
+            "capacity_type": "ON_DEMAND",
+            "cluster_name": "eks-shopops",
+            "disk_size": 0,
+            "force_update_version": null,
+            "id": "eks-shopops:shopops-workers",
+            "instance_types": [
+              "t3.medium"
+            ],
+            "labels": null,
+            "launch_template": [
+              {
+                "id": "lt-0b8ffe5c7264d1b61",
+                "name": "shopops-workers-20261209190108611900000001",
+                "version": "1"
+              }
+            ],
+            "node_group_name": "shopops-workers",
+            "node_group_name_prefix": "",
+            "node_repair_config": [],
+            "node_role_arn": "arn:aws:iam::611558114691:role/LabRole",
+            "release_version": "1.33.13-20261204",
+            "remote_access": [],
+            "resources": [
+              {
+                "autoscaling_groups": [
+                  {
+                    "name": "eks-shopops-workers-8ed12e1a-e19f-e4b7-8acb-1e6a422b3ab8"
+                  }
+                ],
+                "remote_access_security_group_id": ""
+              }
+            ],
+            "scaling_config": [
+              {
+                "desired_size": 2,
+                "max_size": 3,
+                "min_size": 1
+              }
+            ],
+            "status": "ACTIVE",
+            "subnet_ids": [
+              "subnet-03bf64a6b33f50a86",
+              "subnet-04c57a68f8be9169f"
+            ],
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "taint": [],
+            "timeouts": null,
+            "update_config": [
+              {
+                "max_unavailable": 1,
+                "max_unavailable_percentage": 0
+              }
+            ],
+            "version": "1.33"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjozNjAwMDAwMDAwMDAwLCJkZWxldGUiOjM2MDAwMDAwMDAwMDAsInVwZGF0ZSI6MzYwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "aws_eks_cluster.shopops",
+            "aws_launch_template.workers",
+            "aws_subnet.public",
+            "aws_vpc.main",
+            "data.aws_availability_zones.available",
+            "data.aws_iam_role.lab_role"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_instance",
+      "name": "jenkins",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "ami": "ami-03131b864b200af53",
+            "arn": "arn:aws:ec2:us-east-1:611558114691:instance/i-0673ea6fda7c9ea9d",
+            "associate_public_ip_address": true,
+            "availability_zone": "us-east-1a",
+            "capacity_reservation_specification": [
+              {
+                "capacity_reservation_preference": "open",
+                "capacity_reservation_target": []
+              }
+            ],
+            "cpu_core_count": 1,
+            "cpu_options": [
+              {
+                "amd_sev_snp": "",
+                "core_count": 1,
+                "threads_per_core": 2
+              }
+            ],
+            "cpu_threads_per_core": 2,
+            "credit_specification": [
+              {
+                "cpu_credits": "unlimited"
+              }
+            ],
+            "disable_api_stop": false,
+            "disable_api_termination": false,
+            "ebs_block_device": [],
+            "ebs_optimized": false,
+            "enable_primary_ipv6": null,
+            "enclave_options": [
+              {
+                "enabled": false
+              }
+            ],
+            "ephemeral_block_device": [],
+            "get_password_data": false,
+            "hibernation": false,
+            "host_id": "",
+            "host_resource_group_arn": null,
+            "iam_instance_profile": "LabInstanceProfile",
+            "id": "i-0673ea6fda7c9ea9d",
+            "instance_initiated_shutdown_behavior": "stop",
+            "instance_lifecycle": "",
+            "instance_market_options": [],
+            "instance_state": "running",
+            "instance_type": "t3.small",
+            "ipv6_address_count": 0,
+            "ipv6_addresses": [],
+            "key_name": "",
+            "launch_template": [],
+            "maintenance_options": [
+              {
+                "auto_recovery": "default"
+              }
+            ],
+            "metadata_options": [
+              {
+                "http_endpoint": "enabled",
+                "http_protocol_ipv6": "disabled",
+                "http_put_response_hop_limit": 2,
+                "http_tokens": "required",
+                "instance_metadata_tags": "disabled"
+              }
+            ],
+            "monitoring": false,
+            "network_interface": [],
+            "outpost_arn": "",
+            "password_data": "",
+            "placement_group": "",
+            "placement_partition_number": 0,
+            "primary_network_interface_id": "eni-047b543caaacd9bbf",
+            "private_dns": "ip-10-0-0-122.ec2.internal",
+            "private_dns_name_options": [
+              {
+                "enable_resource_name_dns_a_record": false,
+                "enable_resource_name_dns_aaaa_record": false,
+                "hostname_type": "ip-name"
+              }
+            ],
+            "private_ip": "10.0.0.122",
+            "public_dns": "ec2-54-166-252-232.compute-1.amazonaws.com",
+            "public_ip": "54.166.252.232",
+            "root_block_device": [
+              {
+                "delete_on_termination": true,
+                "device_name": "/dev/xvda",
+                "encrypted": false,
+                "iops": 3000,
+                "kms_key_id": "",
+                "tags": null,
+                "tags_all": {
+                  "Project": "ShopOps"
+                },
+                "throughput": 125,
+                "volume_id": "vol-058b8c52bac86734e",
+                "volume_size": 30,
+                "volume_type": "gp3"
+              }
+            ],
+            "secondary_private_ips": [],
+            "security_groups": [],
+            "source_dest_check": true,
+            "spot_instance_request_id": "",
+            "subnet_id": "subnet-04c57a68f8be9169f",
+            "tags": {
+              "Name": "shopops-jenkins"
+            },
+            "tags_all": {
+              "Name": "shopops-jenkins",
+              "Project": "ShopOps"
+            },
+            "tenancy": "default",
+            "timeouts": null,
+            "user_data": "616130e34dec891b403c021a165b51473c7d7cee",
+            "user_data_base64": null,
+            "user_data_replace_on_change": true,
+            "volume_tags": null,
+            "vpc_security_group_ids": [
+              "sg-07a2965691ecfea0f"
+            ]
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "ami"
+              }
+            ]
+          ],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsImRlbGV0ZSI6MTIwMDAwMDAwMDAwMCwicmVhZCI6OTAwMDAwMDAwMDAwLCJ1cGRhdGUiOjYwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "aws_security_group.jenkins",
+            "aws_subnet.public",
+            "aws_vpc.main",
+            "data.aws_availability_zones.available",
+            "data.aws_iam_instance_profile.lab",
+            "data.aws_ssm_parameter.al2023"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_internet_gateway",
+      "name": "igw",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:611558114691:internet-gateway/igw-03d3abb77e5c803aa",
+            "id": "igw-03d3abb77e5c803aa",
+            "owner_id": "611558114691",
+            "tags": {
+              "Name": "shopops-igw"
+            },
+            "tags_all": {
+              "Name": "shopops-igw",
+              "Project": "ShopOps"
+            },
+            "timeouts": null,
+            "vpc_id": "vpc-0c659aecf9766a259"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "aws_vpc.main"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_launch_template",
+      "name": "workers",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:611558114691:launch-template/lt-0b8ffe5c7264d1b61",
+            "block_device_mappings": [],
+            "capacity_reservation_specification": [],
+            "cpu_options": [],
+            "credit_specification": [],
+            "default_version": 1,
+            "description": "",
+            "disable_api_stop": false,
+            "disable_api_termination": false,
+            "ebs_optimized": "",
+            "elastic_gpu_specifications": [],
+            "elastic_inference_accelerator": [],
+            "enclave_options": [],
+            "hibernation_options": [],
+            "iam_instance_profile": [],
+            "id": "lt-0b8ffe5c7264d1b61",
+            "image_id": "",
+            "instance_initiated_shutdown_behavior": "",
+            "instance_market_options": [],
+            "instance_requirements": [],
+            "instance_type": "",
+            "kernel_id": "",
+            "key_name": "",
+            "latest_version": 1,
+            "license_specification": [],
+            "maintenance_options": [],
+            "metadata_options": [
+              {
+                "http_endpoint": "enabled",
+                "http_protocol_ipv6": "",
+                "http_put_response_hop_limit": 2,
+                "http_tokens": "required",
+                "instance_metadata_tags": ""
+              }
+            ],
+            "monitoring": [],
+            "name": "shopops-workers-20261209190108611900000001",
+            "name_prefix": "shopops-workers-",
+            "network_interfaces": [],
+            "placement": [],
+            "private_dns_name_options": [],
+            "ram_disk_id": "",
+            "security_group_names": null,
+            "tag_specifications": [],
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "update_default_version": null,
+            "user_data": "",
+            "vpc_security_group_ids": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_route_table",
+      "name": "public",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:611558114691:route-table/rtb-0fb71c22f70cb6f1b",
+            "id": "rtb-0fb71c22f70cb6f1b",
+            "owner_id": "611558114691",
+            "propagating_vgws": [],
+            "route": [
+              {
+                "carrier_gateway_id": "",
+                "cidr_block": "0.0.0.0/0",
+                "core_network_arn": "",
+                "destination_prefix_list_id": "",
+                "egress_only_gateway_id": "",
+                "gateway_id": "igw-03d3abb77e5c803aa",
+                "ipv6_cidr_block": "",
+                "local_gateway_id": "",
+                "nat_gateway_id": "",
+                "network_interface_id": "",
+                "transit_gateway_id": "",
+                "vpc_endpoint_id": "",
+                "vpc_peering_connection_id": ""
+              }
+            ],
+            "tags": {
+              "Name": "shopops-public-rt"
+            },
+            "tags_all": {
+              "Name": "shopops-public-rt",
+              "Project": "ShopOps"
+            },
+            "timeouts": null,
+            "vpc_id": "vpc-0c659aecf9766a259"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjozMDAwMDAwMDAwMDAsImRlbGV0ZSI6MzAwMDAwMDAwMDAwLCJ1cGRhdGUiOjEyMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "aws_internet_gateway.igw",
+            "aws_vpc.main"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_route_table_association",
+      "name": "public",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "index_key": 0,
+          "schema_version": 0,
+          "attributes": {
+            "gateway_id": "",
+            "id": "rtbassoc-001b9a3192b1d0b85",
+            "route_table_id": "rtb-0fb71c22f70cb6f1b",
+            "subnet_id": "subnet-04c57a68f8be9169f",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjozMDAwMDAwMDAwMDAsImRlbGV0ZSI6MzAwMDAwMDAwMDAwLCJ1cGRhdGUiOjEyMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "aws_internet_gateway.igw",
+            "aws_route_table.public",
+            "aws_subnet.public",
+            "aws_vpc.main",
+            "data.aws_availability_zones.available"
+          ]
+        },
+        {
+          "index_key": 1,
+          "schema_version": 0,
+          "attributes": {
+            "gateway_id": "",
+            "id": "rtbassoc-0e2f2e438e529b715",
+            "route_table_id": "rtb-0fb71c22f70cb6f1b",
+            "subnet_id": "subnet-03bf64a6b33f50a86",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjozMDAwMDAwMDAwMDAsImRlbGV0ZSI6MzAwMDAwMDAwMDAwLCJ1cGRhdGUiOjEyMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "aws_internet_gateway.igw",
+            "aws_route_table.public",
+            "aws_subnet.public",
+            "aws_vpc.main",
+            "data.aws_availability_zones.available"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_s3_bucket",
+      "name": "reports",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "status": "tainted",
+          "schema_version": 0,
+          "attributes": {
+            "acceleration_status": "",
+            "acl": null,
+            "arn": "arn:aws:s3:::shopops-incidents-611558114691",
+            "bucket": "shopops-incidents-611558114691",
+            "bucket_domain_name": "shopops-incidents-611558114691.s3.amazonaws.com",
+            "bucket_prefix": "",
+            "bucket_regional_domain_name": null,
+            "cors_rule": [],
+            "force_destroy": true,
+            "grant": [
+              {
+                "id": "51f27f192231139a72c35315eb9f685c093004776e53a4181e788a18c34d96ec",
+                "permissions": [
+                  "FULL_CONTROL"
+                ],
+                "type": "CanonicalUser",
+                "uri": ""
+              }
+            ],
+            "hosted_zone_id": null,
+            "id": "shopops-incidents-611558114691",
+            "lifecycle_rule": [],
+            "logging": [],
+            "object_lock_configuration": null,
+            "object_lock_enabled": null,
+            "policy": "",
+            "region": null,
+            "replication_configuration": [],
+            "request_payer": "BucketOwner",
+            "server_side_encryption_configuration": [
+              {
+                "rule": [
+                  {
+                    "apply_server_side_encryption_by_default": [
+                      {
+                        "kms_master_key_id": "",
+                        "sse_algorithm": "AES256"
+                      }
+                    ],
+                    "bucket_key_enabled": false
+                  }
+                ]
+              }
+            ],
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "timeouts": null,
+            "versioning": [
+              {
+                "enabled": false,
+                "mfa_delete": false
+              }
+            ],
+            "website": [],
+            "website_domain": null,
+            "website_endpoint": null
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjM2MDAwMDAwMDAwMDAsInJlYWQiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.aws_caller_identity.current"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_security_group",
+      "name": "jenkins",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:611558114691:security-group/sg-07a2965691ecfea0f",
+            "description": "Acces restreint a Jenkins",
+            "egress": [
+              {
+                "cidr_blocks": [
+                  "0.0.0.0/0"
+                ],
+                "description": "",
+                "from_port": 0,
+                "ipv6_cidr_blocks": [],
+                "prefix_list_ids": [],
+                "protocol": "-1",
+                "security_groups": [],
+                "self": false,
+                "to_port": 0
+              }
+            ],
+            "id": "sg-07a2965691ecfea0f",
+            "ingress": [
+              {
+                "cidr_blocks": [
+                  "154.253.29.172/32"
+                ],
+                "description": "Interface Jenkins (ton IP)",
+                "from_port": 8080,
+                "ipv6_cidr_blocks": [],
+                "prefix_list_ids": [],
+                "protocol": "tcp",
+                "security_groups": [],
+                "self": false,
+                "to_port": 8080
+              },
+              {
+                "cidr_blocks": [
+                  "154.253.29.172/32"
+                ],
+                "description": "SSH (ton IP)",
+                "from_port": 22,
+                "ipv6_cidr_blocks": [],
+                "prefix_list_ids": [],
+                "protocol": "tcp",
+                "security_groups": [],
+                "self": false,
+                "to_port": 22
+              },
+              {
+                "cidr_blocks": [
+                  "18.206.107.24/29"
+                ],
+                "description": "SSH via EC2 Instance Connect (console AWS, us-east-1)",
+                "from_port": 22,
+                "ipv6_cidr_blocks": [],
+                "prefix_list_ids": [],
+                "protocol": "tcp",
+                "security_groups": [],
+                "self": false,
+                "to_port": 22
+              }
+            ],
+            "name": "shopops-jenkins-sg",
+            "name_prefix": "",
+            "owner_id": "611558114691",
+            "revoke_rules_on_delete": false,
+            "tags": {
+              "Name": "shopops-jenkins-sg"
+            },
+            "tags_all": {
+              "Name": "shopops-jenkins-sg",
+              "Project": "ShopOps"
+            },
+            "timeouts": null,
+            "vpc_id": "vpc-0c659aecf9766a259"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsImRlbGV0ZSI6OTAwMDAwMDAwMDAwfSwic2NoZW1hX3ZlcnNpb24iOiIxIn0=",
+          "dependencies": [
+            "aws_vpc.main"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_sns_topic",
+      "name": "alerts",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "application_failure_feedback_role_arn": "",
+            "application_success_feedback_role_arn": "",
+            "application_success_feedback_sample_rate": 0,
+            "archive_policy": "",
+            "arn": "arn:aws:sns:us-east-1:611558114691:shopops-alerts",
+            "beginning_archive_time": "",
+            "content_based_deduplication": false,
+            "delivery_policy": "",
+            "display_name": "",
+            "fifo_throughput_scope": "",
+            "fifo_topic": false,
+            "firehose_failure_feedback_role_arn": "",
+            "firehose_success_feedback_role_arn": "",
+            "firehose_success_feedback_sample_rate": 0,
+            "http_failure_feedback_role_arn": "",
+            "http_success_feedback_role_arn": "",
+            "http_success_feedback_sample_rate": 0,
+            "id": "arn:aws:sns:us-east-1:611558114691:shopops-alerts",
+            "kms_master_key_id": "",
+            "lambda_failure_feedback_role_arn": "",
+            "lambda_success_feedback_role_arn": "",
+            "lambda_success_feedback_sample_rate": 0,
+            "name": "shopops-alerts",
+            "name_prefix": "",
+            "owner": "611558114691",
+            "policy": "{\"Id\":\"__default_policy_ID\",\"Statement\":[{\"Action\":[\"SNS:GetTopicAttributes\",\"SNS:SetTopicAttributes\",\"SNS:AddPermission\",\"SNS:RemovePermission\",\"SNS:DeleteTopic\",\"SNS:Subscribe\",\"SNS:ListSubscriptionsByTopic\",\"SNS:Publish\"],\"Condition\":{\"StringEquals\":{\"AWS:SourceOwner\":\"611558114691\"}},\"Effect\":\"Allow\",\"Principal\":{\"AWS\":\"*\"},\"Resource\":\"arn:aws:sns:us-east-1:611558114691:shopops-alerts\",\"Sid\":\"__default_statement_ID\"}],\"Version\":\"2008-10-17\"}",
+            "signature_version": 0,
+            "sqs_failure_feedback_role_arn": "",
+            "sqs_success_feedback_role_arn": "",
+            "sqs_success_feedback_sample_rate": 0,
+            "tags": null,
+            "tags_all": {
+              "Project": "ShopOps"
+            },
+            "tracing_config": ""
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "bnVsbA=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_subnet",
+      "name": "public",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "index_key": 0,
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:611558114691:subnet/subnet-04c57a68f8be9169f",
+            "assign_ipv6_address_on_creation": false,
+            "availability_zone": "us-east-1a",
+            "availability_zone_id": "use1-az6",
+            "cidr_block": "10.0.0.0/24",
+            "customer_owned_ipv4_pool": "",
+            "enable_dns64": false,
+            "enable_lni_at_device_index": 0,
+            "enable_resource_name_dns_a_record_on_launch": false,
+            "enable_resource_name_dns_aaaa_record_on_launch": false,
+            "id": "subnet-04c57a68f8be9169f",
+            "ipv6_cidr_block": "",
+            "ipv6_cidr_block_association_id": "",
+            "ipv6_native": false,
+            "map_customer_owned_ip_on_launch": false,
+            "map_public_ip_on_launch": true,
+            "outpost_arn": "",
+            "owner_id": "611558114691",
+            "private_dns_hostname_type_on_launch": "ip-name",
+            "tags": {
+              "Name": "shopops-public-0",
+              "kubernetes.io/cluster/eks-shopops": "shared",
+              "kubernetes.io/role/elb": "1"
+            },
+            "tags_all": {
+              "Name": "shopops-public-0",
+              "Project": "ShopOps",
+              "kubernetes.io/cluster/eks-shopops": "shared",
+              "kubernetes.io/role/elb": "1"
+            },
+            "timeouts": null,
+            "vpc_id": "vpc-0c659aecf9766a259"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsImRlbGV0ZSI6MTIwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "aws_vpc.main",
+            "data.aws_availability_zones.available"
+          ]
+        },
+        {
+          "index_key": 1,
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:611558114691:subnet/subnet-03bf64a6b33f50a86",
+            "assign_ipv6_address_on_creation": false,
+            "availability_zone": "us-east-1b",
+            "availability_zone_id": "use1-az1",
+            "cidr_block": "10.0.1.0/24",
+            "customer_owned_ipv4_pool": "",
+            "enable_dns64": false,
+            "enable_lni_at_device_index": 0,
+            "enable_resource_name_dns_a_record_on_launch": false,
+            "enable_resource_name_dns_aaaa_record_on_launch": false,
+            "id": "subnet-03bf64a6b33f50a86",
+            "ipv6_cidr_block": "",
+            "ipv6_cidr_block_association_id": "",
+            "ipv6_native": false,
+            "map_customer_owned_ip_on_launch": false,
+            "map_public_ip_on_launch": true,
+            "outpost_arn": "",
+            "owner_id": "611558114691",
+            "private_dns_hostname_type_on_launch": "ip-name",
+            "tags": {
+              "Name": "shopops-public-1",
+              "kubernetes.io/cluster/eks-shopops": "shared",
+              "kubernetes.io/role/elb": "1"
+            },
+            "tags_all": {
+              "Name": "shopops-public-1",
+              "Project": "ShopOps",
+              "kubernetes.io/cluster/eks-shopops": "shared",
+              "kubernetes.io/role/elb": "1"
+            },
+            "timeouts": null,
+            "vpc_id": "vpc-0c659aecf9766a259"
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsImRlbGV0ZSI6MTIwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "aws_vpc.main",
+            "data.aws_availability_zones.available"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "aws_vpc",
+      "name": "main",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:ec2:us-east-1:611558114691:vpc/vpc-0c659aecf9766a259",
+            "assign_generated_ipv6_cidr_block": false,
+            "cidr_block": "10.0.0.0/16",
+            "default_network_acl_id": "acl-085e657ec735ca821",
+            "default_route_table_id": "rtb-0e9a716dad4609bd3",
+            "default_security_group_id": "sg-0afc251579b3af7e1",
+            "dhcp_options_id": "dopt-0341b8c5df46da1d9",
+            "enable_dns_hostnames": true,
+            "enable_dns_support": true,
+            "enable_network_address_usage_metrics": false,
+            "id": "vpc-0c659aecf9766a259",
+            "instance_tenancy": "default",
+            "ipv4_ipam_pool_id": null,
+            "ipv4_netmask_length": null,
+            "ipv6_association_id": "",
+            "ipv6_cidr_block": "",
+            "ipv6_cidr_block_network_border_group": "",
+            "ipv6_ipam_pool_id": "",
+            "ipv6_netmask_length": 0,
+            "main_route_table_id": "rtb-0e9a716dad4609bd3",
+            "owner_id": "611558114691",
+            "tags": {
+              "Name": "shopops-vpc"
+            },
+            "tags_all": {
+              "Name": "shopops-vpc",
+              "Project": "ShopOps"
+            }
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ=="
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}
+
