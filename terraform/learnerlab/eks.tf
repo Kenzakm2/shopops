@@ -34,7 +34,7 @@ resource "aws_eks_node_group" "workers" {
   node_role_arn   = data.aws_iam_role.lab_role.arn
   subnet_ids      = aws_subnet.public[*].id
   instance_types  = ["t3.medium"]
-  ami_type        = "AL2023_x86_64_STANDARD"
+  ami_type        = "BOTTLEROCKET_x86_64"
 
   launch_template {
     id      = aws_launch_template.workers.id
