@@ -35,18 +35,20 @@ prometheus:
               storage: 5Gi
 
 grafana:
-  service:
-    type: ClusterIP           # acces par port-forward (voir commandes) : rien d'expose sur Internet
   persistence:
     enabled: true
     storageClassName: gp3
     size: 2Gi
   resources:
-    requests:
-      cpu: 50m
-      memory: 128Mi
-    limits:
-      memory: 256Mi
+    requests: { cpu: 100m, memory: 256Mi }
+    limits: { memory: 512Mi }
+  livenessProbe:
+    httpGet:
+      path: /api/health
+      port: 3000
+    initialDelaySeconds: 240
+    timeoutSeconds: 30
+    failureThreshold: 10
   # Le mot de passe admin est passe avec --set a l'installation (jamais dans Git)
 
 prometheus-node-exporter:
