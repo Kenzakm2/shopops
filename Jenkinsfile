@@ -13,10 +13,9 @@ pipeline {
   }
 
   environment {
-    AWS_REGION      = 'us-east-1'
-    IMAGE_TAG       = "${env.BUILD_NUMBER}"
-    TMPDIR          = '/var/lib/jenkins/tmp'
-    TRIVY_CACHE_DIR = '/var/lib/jenkins/trivy-cache'
+    AWS_REGION = 'us-east-1'
+    NAMESPACE  = 'retail'
+    IMAGE_TAG  = "${env.BUILD_NUMBER}"
   }
 
   stages {
@@ -40,6 +39,33 @@ pipeline {
           if (params.FAIL_ON_CRITICAL) {
             sh 'trivy image --severity CRITICAL --exit-code 1 --no-progress retail-${SERVICE}:${IMAGE_TAG}'
           }
+        }
+      }
+    }
+
+    stage('Push ECR') {
+      steps {
+        sh '''
+          ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
+          REGISTRY=${ACCOUNT}.dkr.ecr.${AWS_REGION}.amazonaws.com
+          aws ecr get-login-password --region ${AWS_REGION} | docker login --username AWS --password-stdin ${REGISTRY}
+          docker tag retail-${SERVICE}:${IMAGE_TAG} ${REGISTRY}/retail-${SERVICE}:${IMAGE_TAG}
+          docker push ${REGISTRY}/retail-${SERVICE}:${IMAGE_TAG}
+        '''
+      }
+    }
+
+    stage('Deploy EKS') {
+      steps {
+        withCredentials([file(credentialsId: 'kubeconfig-eks', variable: 'KUBECONFIG')]) {
+          sh '''
+            ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
+            REGISTRY=${ACCOUNT}.dkr.ecr.${AWS_REGION}.amazonaws.com
+            DEPLOY=${SERVICE}
+            if [ "${SERVICE}" = "cart" ]; then DEPLOY=carts; fi
+            kubectl set image deployment/${DEPLOY} "*=${REGISTRY}/retail-${SERVICE}:${IMAGE_TAG}" -n ${NAMESPACE}
+            kubectl rollout status deployment/${DEPLOY} -n ${NAMESPACE} --timeout=300s
+          '''
         }
       }
     }
